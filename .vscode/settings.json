@@ -1,0 +1,14 @@
+{
+  "minapp-vscode.wxmlFormatter": "prettier",
+  "minapp-vscode.prettier": {
+    "singleQuote": true,
+    "semi": false,
+    "printWidth": 80,
+    "trailingComma": "none",
+    "endOfLine": "auto"
+  },
+  "[wxml]": {
+    "editor.defaultFormatter": "qiu8310.minapp-vscode"
+  },
+  "minapp-vscode.formatMaxLineCharacters": 80
+}
